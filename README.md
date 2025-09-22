@@ -31,6 +31,9 @@ yarn dev
 yarn test
 ```
 
+Troubleshooting
+> If you run into issues installing packages try run nvm use v22 then yarn
+
 Tools uses
 
 - Vite

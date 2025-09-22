@@ -1,7 +1,13 @@
+import Header from './components/Header';
 import ParcelStatus from './components/ParcelStatus';
 
 function App() {
-  return <ParcelStatus />;
+  return (
+    <>
+      <Header />
+      <ParcelStatus />;
+    </>
+  );
 }
 
 export default App;
