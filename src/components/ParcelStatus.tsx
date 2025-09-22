@@ -25,7 +25,7 @@ export default function ParcelStatus() {
               {data.completed ? (
                 <span className='text-green-600'>Delivered</span>
               ) : (
-                <span className='text-yellow-600'>In Transit</span>
+                <span className='text-yellow-600'>Pending</span>
               )}
             </p>
           </div>
