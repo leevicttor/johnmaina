@@ -9,7 +9,7 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
-    setupFiles: './setupTests.ts',
+    setupFiles: './setupFiles.ts',
   },
   plugins: [react(), tailwindcss()],
   server: {
