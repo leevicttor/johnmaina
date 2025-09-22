@@ -14,7 +14,7 @@ async function fetchParcel(resource: string): Promise<Parcel> {
   if (!res.ok) {
     throw new Error('Failed to fetch parcel');
   }
-  const data = await res.json();
+  const data: Parcel = await res.json();
   return { id: data.id, completed: data.completed };
 }
 

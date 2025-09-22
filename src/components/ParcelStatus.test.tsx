@@ -40,7 +40,7 @@ describe('ParcelStatus', function () {
     expect(screen.getByText(/error: network error/i)).toBeInTheDocument();
   });
 
-  it('renders success state with delivered parcel', () => {
+  it('renders success state with delivered parcel', function () {
     useParcelMock.mockReturnValue({
       ...result,
       isLoading: false,

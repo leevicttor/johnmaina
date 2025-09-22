@@ -1,7 +1,7 @@
 import { type ReactNode } from 'react';
 import { useParcel, type Parcel } from './useParcel';
 import { it, vi, expect, describe, beforeEach } from 'vitest';
-import { renderHook, act, waitFor } from '@testing-library/react';
+import { act, waitFor, renderHook } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 
 function createWrapper() {
@@ -35,7 +35,7 @@ describe('useParcel', function () {
     await waitFor(() => expect(result.current.data).toEqual(mockData));
   });
 
-  it('refetch can be called', async function () {
+  it('re-fetches data on retry', async function () {
     const mockData: Parcel = { id: 2, completed: false };
     const fetchMock = vi.spyOn(globalThis, 'fetch').mockResolvedValue({
       ok: true,
